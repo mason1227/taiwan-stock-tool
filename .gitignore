@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tool output (generated locally; a sample is kept in docs/)
+output/
+
+# OS
+.DS_Store
